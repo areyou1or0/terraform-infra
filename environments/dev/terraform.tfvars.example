@@ -1,0 +1,1 @@
+secrets_kms_key_arn = "arn:aws:kms:REGION:ACCOUNT_ID:key/KEY_ID"
